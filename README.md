@@ -1,5 +1,3 @@
-# WareHouse-Network-Optimisation
-
 # 🏭 Warehouse Network Optimization
 
 ## 📌 1. Project Overview
